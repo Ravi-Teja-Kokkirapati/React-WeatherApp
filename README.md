@@ -16,6 +16,15 @@ A dynamic weather application built with React, that fetches real-time weather d
 - **OpenWeatherMap API:** The data source for all weather information.
 - **Vite:** A fast build tool for modern web projects.
 
+## Live Deployment
+
+You can view a live version of the application here:
+
+- **Netlify:** [https://splendorous-cat-998f98.netlify.app/](https://splendorous-cat-998f98.netlify.app/)
+
+***
+
+
 ## Setup and Installation
 
 1.  **Clone the repository:**
@@ -41,8 +50,6 @@ A dynamic weather application built with React, that fetches real-time weather d
     ```bash
     npm run dev
     ```
-
-
 
 ## How it Works
 
